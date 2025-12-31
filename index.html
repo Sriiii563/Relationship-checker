@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Relationship Role Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>Relationship Role Coverage Checker</h1>
+
+<form id="checkerForm">
+
+  <div class="role">
+    <label>1. Safety & Security</label>
+    <input type="range" min="0" max="1" step="0.25" value="0.5" class="score">
+    <input type="text" placeholder="Person name / role" class="person">
+  </div>
+
+  <div class="role">
+    <label>2. Learning & Growth</label>
+    <input type="range" min="0" max="1" step="0.25" value="0.5" class="score">
+    <input type="text" class="person">
+  </div>
+
+  <div class="role">
+    <label>3. Emotional Closeness</label>
+    <input type="range" min="0" max="1" step="0.25" value="0.5" class="score">
+    <input type="text" class="person">
+  </div>
+
+  <div class="role">
+    <label>4. Shared Identity</label>
+    <input type="range" min="0" max="1" step="0.25" value="0.5" class="score">
+    <input type="text" class="person">
+  </div>
+
+  <div class="role">
+    <label>5. Romantic Intimacy</label>
+    <input type="range" min="0" max="1" step="0.25" value="0" class="score">
+    <input type="text" class="person">
+  </div>
+
+  <div class="role">
+    <label>6. Help & Guidance</label>
+    <input type="range" min="0" max="1" step="0.25" value="0.5" class="score">
+    <input type="text" class="person">
+  </div>
+
+  <div class="role">
+    <label>7. Fun & Relaxation</label>
+    <input type="range" min="0" max="1" step="0.25" value="0.5" class="score">
+    <input type="text" class="person">
+  </div>
+
+  <button type="submit">Analyze</button>
+</form>
+
+<div id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
